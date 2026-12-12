@@ -7,7 +7,7 @@ func main() {
 	var barang1, barang2, barang3, barang4, barang5 string
 	var status1, status2, status3, status4, status5 bool
 
-	var pilihan, nomor, jumlahSudahDibawa int
+	var pilihan, nomor, jumlahsudahdibawa int
 	var persentase float64
 
 	barang1 = "Baju"
