@@ -7,7 +7,7 @@ func main() {
 	var barang1, barang2, barang3, barang4, barang5 string
 	var status1, status2, status3, status4, status5 bool
 
-	var pilihan, nomor, jumlahSudahDibawa int
+	var pilihan, nomor, j int
 	var persentase float64
 
 	barang1 = "Baju"
@@ -123,33 +123,45 @@ func main() {
 			}
 
 		} else if pilihan == 4 {
-			jumlahSudahDibawa = 0
+			j = 0
+
+			fmt.Println("\n=== RINGKASAN PERSIAPAN ===")
+			fmt.Println("Barang yang sudah dibawa:")
 
 			if status1 {
-				jumlahSudahDibawa = jumlahSudahDibawa + 1
+				j = j + 1
+				fmt.Println("- ", barang1)
 			}
 
 			if status2 {
-				jumlahSudahDibawa = jumlahSudahDibawa + 1
+				j = j + 1
+				fmt.Println("- ", barang2)
 			}
 
 			if status3 {
-				jumlahSudahDibawa = jumlahSudahDibawa + 1
+				j = j + 1
+				fmt.Println("- ", barang3)
 			}
 
 			if status4 {
-				jumlahSudahDibawa = jumlahSudahDibawa + 1
+				j = j + 1
+				fmt.Println("- ", barang4)
 			}
 
 			if status5 {
-				jumlahSudahDibawa = jumlahSudahDibawa + 1
+				j = j + 1
+				fmt.Println("- ", barang5)
 			}
 
-			persentase = (float64(jumlahSudahDibawa) / 5) * 100
+			if j == 0 {
+				fmt.Println("Belum ada barang yang dibawa.")
+			}
+
+			persentase = (float64(j) / 5) * 100
 
 			fmt.Println("\n=== RINGKASAN PERSIAPAN ===")
-			fmt.Println("Jumlah barang dibawa:", jumlahSudahDibawa)
-			fmt.Println("Jumlah barang belum dibawa:", 5-jumlahSudahDibawa)
+			fmt.Println("Jumlah barang dibawa:", j)
+			fmt.Println("Jumlah barang belum dibawa:", 5-j)
 			fmt.Println("Persentase persiapan:", persentase, "%")
 
 		} else if pilihan == 5 {
