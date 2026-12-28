@@ -3,24 +3,17 @@ package main
 import "fmt"
 
 func main() {
-
 	var barang1, barang2, barang3, barang4, barang5 string
 	var status1, status2, status3, status4, status5 bool
-
+	var kategori1, kategori2, kategori3, kategori4, kategori5 rune
 	var pilihan, nomor, j int
 	var p float64
 
-	barang1 = "Baju"
-	barang2 = "Celana"
-	barang3 = "Obat"
-	barang4 = "Charger"
-	barang5 = "Dompet"
+	barang1, barang2, barang3, barang4, barang5 = "Baju", "Celana", "Obat", "Charger", "Dompet"
 
-	status1 = false
-	status2 = false
-	status3 = false
-	status4 = false
-	status5 = false
+	kategori1, kategori2, kategori3, kategori4, kategori5 = 'P', 'P', 'K', 'E', 'P'
+
+	status1, status2, status3, status4, status5 = false, false, false, false, false
 
 	for {
 		fmt.Println("\n=== MENU CHECKLIST BARANG ===")
@@ -36,33 +29,29 @@ func main() {
 			fmt.Println("\n=== DAFTAR BARANG ===")
 
 			if status1 {
-				fmt.Println("1.", barang1, "- Sudah dibawa")
+				fmt.Println("1.", barang1, string(kategori1), "- Sudah dibawa")
 			} else {
-				fmt.Println("1.", barang1, "- Belum dibawa")
+				fmt.Println("1.", barang1, string(kategori1), "- Belum dibawa")
 			}
-
 			if status2 {
-				fmt.Println("2.", barang2, "- Sudah dibawa")
+				fmt.Println("2.", barang2, string(kategori2), "- Sudah dibawa")
 			} else {
-				fmt.Println("2.", barang2, "- Belum dibawa")
+				fmt.Println("2.", barang2, string(kategori2), "- Belum dibawa")
 			}
-
 			if status3 {
-				fmt.Println("3.", barang3, "- Sudah dibawa")
+				fmt.Println("3.", barang3, string(kategori3), "- Sudah dibawa")
 			} else {
-				fmt.Println("3.", barang3, "- Belum dibawa")
+				fmt.Println("3.", barang3, string(kategori3), "- Belum dibawa")
 			}
-
 			if status4 {
-				fmt.Println("4.", barang4, "- Sudah dibawa")
+				fmt.Println("4.", barang4, string(kategori4), "- Sudah dibawa")
 			} else {
-				fmt.Println("4.", barang4, "- Belum dibawa")
+				fmt.Println("4.", barang4, string(kategori4), "- Belum dibawa")
 			}
-
 			if status5 {
-				fmt.Println("5.", barang5, "- Sudah dibawa")
+				fmt.Println("5.", barang5, string(kategori5), "- Sudah dibawa")
 			} else {
-				fmt.Println("5.", barang5, "- Belum dibawa")
+				fmt.Println("5.", barang5, string(kategori5), "- Belum dibawa")
 			}
 
 		} else if pilihan == 2 {
@@ -98,23 +87,19 @@ func main() {
 		} else if pilihan == 3 {
 			fmt.Println("\n=== BARANG BELUM DIBAWA ===")
 
-			if status1 == false {
+			if !status1 {
 				fmt.Println(barang1)
 			}
-
-			if status2 == false {
+			if !status2 {
 				fmt.Println(barang2)
 			}
-
-			if status3 == false {
+			if !status3 {
 				fmt.Println(barang3)
 			}
-
-			if status4 == false {
+			if !status4 {
 				fmt.Println(barang4)
 			}
-
-			if status5 == false {
+			if !status5 {
 				fmt.Println(barang5)
 			}
 
@@ -125,32 +110,27 @@ func main() {
 		} else if pilihan == 4 {
 			j = 0
 
-			fmt.Println("\n=== RINGKASAN PERSIAPAN ===")
-			fmt.Println("Barang yang sudah dibawa:")
+			fmt.Println("\n=== BARANG YANG SUDAH DIBAWA ===")
 
 			if status1 {
-				j = j + 1
-				fmt.Println("- ", barang1)
+				j++
+				fmt.Println(barang1)
 			}
-
 			if status2 {
-				j = j + 1
-				fmt.Println("- ", barang2)
+				j++
+				fmt.Println(barang2)
 			}
-
 			if status3 {
-				j = j + 1
-				fmt.Println("- ", barang3)
+				j++
+				fmt.Println(barang3)
 			}
-
 			if status4 {
-				j = j + 1
-				fmt.Println("- ", barang4)
+				j++
+				fmt.Println(barang4)
 			}
-
 			if status5 {
-				j = j + 1
-				fmt.Println("- ", barang5)
+				j++
+				fmt.Println(barang5)
 			}
 
 			if j == 0 {
