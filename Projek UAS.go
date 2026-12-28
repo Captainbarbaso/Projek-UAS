@@ -8,7 +8,7 @@ func main() {
 	var status1, status2, status3, status4, status5 bool
 
 	var pilihan, nomor, j int
-	var persentase float64
+	var p float64
 
 	barang1 = "Baju"
 	barang2 = "Celana"
@@ -157,12 +157,12 @@ func main() {
 				fmt.Println("Belum ada barang yang dibawa.")
 			}
 
-			persentase = (float64(j) / 5) * 100
+			p = (float64(j) / 5) * 100
 
 			fmt.Println("\n=== RINGKASAN PERSIAPAN ===")
 			fmt.Println("Jumlah barang dibawa:", j)
 			fmt.Println("Jumlah barang belum dibawa:", 5-j)
-			fmt.Println("Persentase persiapan:", persentase, "%")
+			fmt.Println("Persentase persiapan:", p, "%")
 
 		} else if pilihan == 5 {
 			fmt.Println("Program selesai")
