@@ -89,15 +89,15 @@ func main() {
 			fmt.Println("\n=== BARANG YANG SUDAH DIBAWA ===")
 
 			if status1 {
-				j++
+				j = j + 1
 				fmt.Println(barang1)
 			}
 			if status2 {
-				j++
+				j = j + 1
 				fmt.Println(barang2)
 			}
 			if status3 {
-				j++
+				j = j + 1
 				fmt.Println(barang3)
 			}
 
